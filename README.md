@@ -10,7 +10,7 @@
 启动evil-ollama，创建一个langflow流程如下图，并设置langflow中ollama模块的api url为evil-ollama的监听地址
 ![创建langflow流程](1.png)
 
-未执行前的tmp目录
+执行前的tmp目录
 
 ![执行前](2.png)
 
