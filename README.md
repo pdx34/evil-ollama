@@ -1,5 +1,5 @@
 # evil-ollama for CVE-2026-7700 (受影响范围： Langflow ≥ 1.3.0 且 < 1.10.3)
-# 快速开始
+# 快速开始(测试版本为 1.10.0)
     ./evill-ollama -h 
         Usage of ./evill-ollama:#        
             -ip string            
