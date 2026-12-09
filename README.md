@@ -1,4 +1,4 @@
-# evil-ollama for CVE-2026-7700
+# evil-ollama for CVE-2026-7700 (受影响范围： Langflow ≥ 1.3.0 且 < 1.10.3)
 # 快速开始
     ./evill-ollama -h 
         Usage of ./evill-ollama:#        
